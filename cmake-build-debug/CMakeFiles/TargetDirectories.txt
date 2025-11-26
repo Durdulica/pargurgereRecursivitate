@@ -1,0 +1,3 @@
+D:/info/c++/clion/parcurgereRecursivitate/cmake-build-debug/CMakeFiles/parcurgereRecursivitate.dir
+D:/info/c++/clion/parcurgereRecursivitate/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/info/c++/clion/parcurgereRecursivitate/cmake-build-debug/CMakeFiles/rebuild_cache.dir
